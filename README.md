@@ -2,6 +2,8 @@
 
 Lei nº 5.172, de 25 de outubro de 1966 (Denominado Código Tributário Nacional; dispõe sobre o Sistema Tributário Nacional e institui normas gerais de direito tributário aplicáveis à União, Estados e Municípios) — texto compilado, em áudio, em português, lida do início ao fim.
 
+Áudio produzido em 12 de dezembro de 2026.
+
 **Ouça online:** https://sosmaringa.github.io/Lei-5172-1966-Codigo-Tributario-Nacional/
 
 ## O áudio
